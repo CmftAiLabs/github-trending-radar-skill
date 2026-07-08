@@ -1,0 +1,481 @@
+{
+  "generated_at": "2026-07-07 14:57:17 CST",
+  "repos": [
+    {
+      "full_name": "asgeirtj/system_prompts_leaks",
+      "period": "daily",
+      "rank": 1,
+      "relevance_score": 73,
+      "confidence_score": 59,
+      "relevance_level_label": "可观察",
+      "confidence_level_label": "证据一般",
+      "technical_keyword": "Coding Agent Runtime",
+      "business_scenario_keyword": "内容生产自动化",
+      "matched_directions": [
+        "Skills / Plugin 治理",
+        "Agent 训练框架",
+        "代码库知识图谱"
+      ]
+    },
+    {
+      "full_name": "addyosmani/agent-skills",
+      "period": "daily",
+      "rank": 2,
+      "relevance_score": 88,
+      "confidence_score": 68,
+      "relevance_level_label": "高相关",
+      "confidence_level_label": "证据一般",
+      "technical_keyword": "Coding Agent Runtime",
+      "business_scenario_keyword": "需求-测试-上线自动化",
+      "matched_directions": [
+        "Skills / Plugin 治理",
+        "需求-测试-上线自动化",
+        "Agent 训练框架"
+      ]
+    },
+    {
+      "full_name": "Zackriya-Solutions/meetily",
+      "period": "daily",
+      "rank": 3,
+      "relevance_score": 87,
+      "confidence_score": 78,
+      "relevance_level_label": "高相关",
+      "confidence_level_label": "证据一般",
+      "technical_keyword": "Local-First AI App",
+      "business_scenario_keyword": "私有化 AI 助手",
+      "matched_directions": [
+        "数据安全 / 私有化",
+        "需求-测试-上线自动化",
+        "Skills / Plugin 治理"
+      ]
+    },
+    {
+      "full_name": "ruvnet/RuView",
+      "period": "daily",
+      "rank": 4,
+      "relevance_score": 100,
+      "confidence_score": 90,
+      "relevance_level_label": "高相关",
+      "confidence_level_label": "证据充分",
+      "technical_keyword": "Plugin Directory",
+      "business_scenario_keyword": "安全合规观察",
+      "matched_directions": [
+        "Skills / Plugin 治理",
+        "需求-测试-上线自动化",
+        "Agent 训练框架"
+      ]
+    },
+    {
+      "full_name": "Leonxlnx/taste-skill",
+      "period": "daily",
+      "rank": 5,
+      "relevance_score": 86,
+      "confidence_score": 63,
+      "relevance_level_label": "高相关",
+      "confidence_level_label": "证据一般",
+      "technical_keyword": "Skill Pack",
+      "business_scenario_keyword": "技能市场治理",
+      "matched_directions": [
+        "Skills / Plugin 治理",
+        "需求-测试-上线自动化",
+        "Agent 训练框架"
+      ]
+    },
+    {
+      "full_name": "alirezarezvani/claude-skills",
+      "period": "daily",
+      "rank": 6,
+      "relevance_score": 93,
+      "confidence_score": 78,
+      "relevance_level_label": "高相关",
+      "confidence_level_label": "证据一般",
+      "technical_keyword": "Coding Agent Runtime",
+      "business_scenario_keyword": "安全合规观察",
+      "matched_directions": [
+        "Skills / Plugin 治理",
+        "需求-测试-上线自动化",
+        "Agent 训练框架"
+      ]
+    },
+    {
+      "full_name": "ogulcancelik/herdr",
+      "period": "daily",
+      "rank": 9,
+      "relevance_score": 88,
+      "confidence_score": 91,
+      "relevance_level_label": "高相关",
+      "confidence_level_label": "证据充分",
+      "technical_keyword": "Agent-Native CLI",
+      "business_scenario_keyword": "工具调用编排",
+      "matched_directions": [
+        "Skills / Plugin 治理",
+        "Agent 训练框架",
+        "资源池 / 工具调度"
+      ]
+    },
+    {
+      "full_name": "mvanhorn/last30days-skill",
+      "period": "daily",
+      "rank": 8,
+      "relevance_score": 95,
+      "confidence_score": 86,
+      "relevance_level_label": "高相关",
+      "confidence_level_label": "证据充分",
+      "technical_keyword": "Coding Agent Runtime",
+      "business_scenario_keyword": "技能市场治理",
+      "matched_directions": [
+        "Skills / Plugin 治理",
+        "Agent 训练框架",
+        "需求-测试-上线自动化"
+      ]
+    },
+    {
+      "full_name": "openai/codex-plugin-cc",
+      "period": "daily",
+      "rank": 7,
+      "relevance_score": 91,
+      "confidence_score": 79,
+      "relevance_level_label": "高相关",
+      "confidence_level_label": "证据一般",
+      "technical_keyword": "Coding Agent Runtime",
+      "business_scenario_keyword": "工具调用编排",
+      "matched_directions": [
+        "Skills / Plugin 治理",
+        "需求-测试-上线自动化",
+        "Agent 训练框架"
+      ]
+    },
+    {
+      "full_name": "bradautomates/claude-video",
+      "period": "daily",
+      "rank": 10,
+      "relevance_score": 77,
+      "confidence_score": 69,
+      "relevance_level_label": "可观察",
+      "confidence_level_label": "证据一般",
+      "technical_keyword": "Coding Agent Runtime",
+      "business_scenario_keyword": "技能市场治理",
+      "matched_directions": [
+        "Skills / Plugin 治理",
+        "Agent 训练框架",
+        "代码库知识图谱"
+      ]
+    },
+    {
+      "full_name": "usestrix/strix",
+      "period": "weekly",
+      "rank": 1,
+      "relevance_score": 93,
+      "confidence_score": 86,
+      "relevance_level_label": "高相关",
+      "confidence_level_label": "证据充分",
+      "technical_keyword": "Agent-Native CLI",
+      "business_scenario_keyword": "需求-测试-上线自动化",
+      "matched_directions": [
+        "资源池 / 工具调度",
+        "需求-测试-上线自动化",
+        "代码库知识图谱"
+      ]
+    },
+    {
+      "full_name": "hasaneyldrm/exercises-dataset",
+      "period": "weekly",
+      "rank": 2,
+      "relevance_score": 46,
+      "confidence_score": 47,
+      "relevance_level_label": "低相关",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "Browser Automation",
+      "business_scenario_keyword": "内容生产自动化",
+      "matched_directions": [
+        "需求-测试-上线自动化"
+      ]
+    },
+    {
+      "full_name": "diegosouzapw/OmniRoute",
+      "period": "weekly",
+      "rank": 3,
+      "relevance_score": 100,
+      "confidence_score": 100,
+      "relevance_level_label": "高相关",
+      "confidence_level_label": "证据充分",
+      "technical_keyword": "Coding Agent Runtime",
+      "business_scenario_keyword": "技能市场治理",
+      "matched_directions": [
+        "Skills / Plugin 治理",
+        "Agent 训练框架",
+        "数据安全 / 私有化"
+      ]
+    },
+    {
+      "full_name": "altic-dev/FluidVoice",
+      "period": "weekly",
+      "rank": 5,
+      "relevance_score": 70,
+      "confidence_score": 73,
+      "relevance_level_label": "可观察",
+      "confidence_level_label": "证据一般",
+      "technical_keyword": "Local-First AI App",
+      "business_scenario_keyword": "需求-测试-上线自动化",
+      "matched_directions": [
+        "数据安全 / 私有化",
+        "需求-测试-上线自动化",
+        "代码库知识图谱"
+      ]
+    },
+    {
+      "full_name": "xbtlin/ai-berkshire",
+      "period": "weekly",
+      "rank": 7,
+      "relevance_score": 75,
+      "confidence_score": 61,
+      "relevance_level_label": "可观察",
+      "confidence_level_label": "证据一般",
+      "technical_keyword": "Coding Agent Runtime",
+      "business_scenario_keyword": "工具调用编排",
+      "matched_directions": [
+        "Agent 训练框架",
+        "Skills / Plugin 治理",
+        "代码库知识图谱"
+      ]
+    },
+    {
+      "full_name": "alibaba/page-agent",
+      "period": "weekly",
+      "rank": 8,
+      "relevance_score": 89,
+      "confidence_score": 83,
+      "relevance_level_label": "高相关",
+      "confidence_level_label": "证据充分",
+      "technical_keyword": "Developer Runtime",
+      "business_scenario_keyword": "需求-测试-上线自动化",
+      "matched_directions": [
+        "Skills / Plugin 治理",
+        "数据安全 / 私有化",
+        "Agent 训练框架"
+      ]
+    },
+    {
+      "full_name": "browser-use/video-use",
+      "period": "weekly",
+      "rank": 9,
+      "relevance_score": 71,
+      "confidence_score": 59,
+      "relevance_level_label": "可观察",
+      "confidence_level_label": "证据一般",
+      "technical_keyword": "Coding Agent Runtime",
+      "business_scenario_keyword": "内容生产自动化",
+      "matched_directions": [
+        "Skills / Plugin 治理",
+        "Agent 训练框架",
+        "代码库知识图谱"
+      ]
+    },
+    {
+      "full_name": "Robbyant/lingbot-map",
+      "period": "weekly",
+      "rank": 10,
+      "relevance_score": 71,
+      "confidence_score": 64,
+      "relevance_level_label": "可观察",
+      "confidence_level_label": "证据一般",
+      "technical_keyword": "Agent Memory",
+      "business_scenario_keyword": "Agent 持久记忆",
+      "matched_directions": [
+        "Agent 训练框架",
+        "需求-测试-上线自动化",
+        "Skills / Plugin 治理"
+      ]
+    },
+    {
+      "full_name": "apple/container",
+      "period": "monthly",
+      "rank": 1,
+      "relevance_score": 93,
+      "confidence_score": 74,
+      "relevance_level_label": "高相关",
+      "confidence_level_label": "证据一般",
+      "technical_keyword": "Agent-Native CLI",
+      "business_scenario_keyword": "需求-测试-上线自动化",
+      "matched_directions": [
+        "Skills / Plugin 治理",
+        "需求-测试-上线自动化",
+        "企业知识库 / RAG"
+      ]
+    },
+    {
+      "full_name": "DeusData/codebase-memory-mcp",
+      "period": "monthly",
+      "rank": 2,
+      "relevance_score": 84,
+      "confidence_score": 81,
+      "relevance_level_label": "高相关",
+      "confidence_level_label": "证据充分",
+      "technical_keyword": "Coding Agent Runtime",
+      "business_scenario_keyword": "Agent 持久记忆",
+      "matched_directions": [
+        "Agent 训练框架",
+        "代码库知识图谱",
+        "企业知识库 / RAG"
+      ]
+    },
+    {
+      "full_name": "calesthio/OpenMontage",
+      "period": "monthly",
+      "rank": 3,
+      "relevance_score": 89,
+      "confidence_score": 86,
+      "relevance_level_label": "高相关",
+      "confidence_level_label": "证据充分",
+      "technical_keyword": "Coding Agent Runtime",
+      "business_scenario_keyword": "内容生产自动化",
+      "matched_directions": [
+        "Skills / Plugin 治理",
+        "需求-测试-上线自动化",
+        "Agent 训练框架"
+      ]
+    },
+    {
+      "full_name": "NVIDIA/SkillSpector",
+      "period": "monthly",
+      "rank": 4,
+      "relevance_score": 90,
+      "confidence_score": 88,
+      "relevance_level_label": "高相关",
+      "confidence_level_label": "证据充分",
+      "technical_keyword": "Coding Agent Runtime",
+      "business_scenario_keyword": "安全合规观察",
+      "matched_directions": [
+        "Skills / Plugin 治理",
+        "Agent 训练框架",
+        "代码库知识图谱"
+      ]
+    },
+    {
+      "full_name": "Panniantong/Agent-Reach",
+      "period": "monthly",
+      "rank": 5,
+      "relevance_score": 80,
+      "confidence_score": 86,
+      "relevance_level_label": "高相关",
+      "confidence_level_label": "证据充分",
+      "technical_keyword": "Browser Automation",
+      "business_scenario_keyword": "工具调用编排",
+      "matched_directions": [
+        "Agent 训练框架",
+        "Skills / Plugin 治理",
+        "代码库知识图谱"
+      ]
+    },
+    {
+      "full_name": "iptv-org/iptv",
+      "period": "monthly",
+      "rank": 6,
+      "relevance_score": 82,
+      "confidence_score": 77,
+      "relevance_level_label": "高相关",
+      "confidence_level_label": "证据一般",
+      "technical_keyword": "Agent-Native CLI",
+      "business_scenario_keyword": "内容生产自动化",
+      "matched_directions": [
+        "Skills / Plugin 治理",
+        "需求-测试-上线自动化",
+        "代码库知识图谱"
+      ]
+    },
+    {
+      "full_name": "simplex-chat/simplex-chat",
+      "period": "monthly",
+      "rank": 8,
+      "relevance_score": 85,
+      "confidence_score": 96,
+      "relevance_level_label": "高相关",
+      "confidence_level_label": "证据充分",
+      "technical_keyword": "Agent-Native CLI",
+      "business_scenario_keyword": "安全合规观察",
+      "matched_directions": [
+        "数据安全 / 私有化",
+        "需求-测试-上线自动化",
+        "Skills / Plugin 治理"
+      ]
+    },
+    {
+      "full_name": "interviewstreet/hiring-agent",
+      "period": "monthly",
+      "rank": 10,
+      "relevance_score": 69,
+      "confidence_score": 64,
+      "relevance_level_label": "可观察",
+      "confidence_level_label": "证据一般",
+      "technical_keyword": "Agent-Native CLI",
+      "business_scenario_keyword": "内容生产自动化",
+      "matched_directions": [
+        "需求-测试-上线自动化",
+        "Skills / Plugin 治理",
+        "代码库知识图谱"
+      ]
+    }
+  ],
+  "keyword_heat_ranking": [
+    {
+      "keyword": "Coding Agent Runtime",
+      "heat": 116,
+      "width": 100
+    },
+    {
+      "keyword": "需求-测试-上线自动化",
+      "heat": 54,
+      "width": 47
+    },
+    {
+      "keyword": "内容生产自动化",
+      "heat": 52,
+      "width": 45
+    },
+    {
+      "keyword": "Agent-Native CLI",
+      "heat": 50,
+      "width": 43
+    },
+    {
+      "keyword": "技能市场治理",
+      "heat": 37,
+      "width": 32
+    },
+    {
+      "keyword": "安全合规观察",
+      "heat": 36,
+      "width": 31
+    },
+    {
+      "keyword": "工具调用编排",
+      "heat": 34,
+      "width": 29
+    },
+    {
+      "keyword": "Local-First AI App",
+      "heat": 22,
+      "width": 19
+    },
+    {
+      "keyword": "Browser Automation",
+      "heat": 20,
+      "width": 17
+    },
+    {
+      "keyword": "Agent 持久记忆",
+      "heat": 15,
+      "width": 13
+    },
+    {
+      "keyword": "私有化 AI 助手",
+      "heat": 13,
+      "width": 11
+    },
+    {
+      "keyword": "Plugin Directory",
+      "heat": 12,
+      "width": 10
+    }
+  ]
+}

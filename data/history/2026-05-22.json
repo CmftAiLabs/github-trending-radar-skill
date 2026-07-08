@@ -1,0 +1,508 @@
+{
+  "generated_at": "2026-05-22 10:54:37 CST",
+  "repos": [
+    {
+      "full_name": "anthropics/claude-plugins-official",
+      "period": "daily",
+      "rank": 1,
+      "relevance_score": 55,
+      "confidence_score": 6,
+      "relevance_level_label": "可观察",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "Plugin Directory",
+      "business_scenario_keyword": "技能市场治理",
+      "matched_directions": [
+        "agent 训练框架",
+        "skills",
+        "ToB AI 研发重构"
+      ]
+    },
+    {
+      "full_name": "colbymchenry/codegraph",
+      "period": "daily",
+      "rank": 2,
+      "relevance_score": 54,
+      "confidence_score": 6,
+      "relevance_level_label": "可观察",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "Coding Agent Runtime",
+      "business_scenario_keyword": "企业知识库增强",
+      "matched_directions": [
+        "ToB AI 研发重构",
+        "agent 训练框架",
+        "知识库 / 知识图谱"
+      ]
+    },
+    {
+      "full_name": "multica-ai/andrej-karpathy-skills",
+      "period": "daily",
+      "rank": 3,
+      "relevance_score": 50,
+      "confidence_score": 6,
+      "relevance_level_label": "可观察",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "Skill Pack",
+      "business_scenario_keyword": "研发流程标准化",
+      "matched_directions": [
+        "agent 训练框架",
+        "ToB AI 研发重构",
+        "skills"
+      ]
+    },
+    {
+      "full_name": "dotnet/skills",
+      "period": "daily",
+      "rank": 4,
+      "relevance_score": 49,
+      "confidence_score": 6,
+      "relevance_level_label": "可观察",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "Skill Pack",
+      "business_scenario_keyword": "内部代码库理解",
+      "matched_directions": [
+        "agent 训练框架",
+        "ToB AI 研发重构",
+        "skills"
+      ]
+    },
+    {
+      "full_name": "obra/superpowers",
+      "period": "daily",
+      "rank": 5,
+      "relevance_score": 48,
+      "confidence_score": 6,
+      "relevance_level_label": "可观察",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "Skill Pack",
+      "business_scenario_keyword": "技能市场治理",
+      "matched_directions": [
+        "skills",
+        "ToB AI 研发重构",
+        "需求整理到测试上线的全流程"
+      ]
+    },
+    {
+      "full_name": "HKUDS/CLI-Anything",
+      "period": "daily",
+      "rank": 6,
+      "relevance_score": 40,
+      "confidence_score": 6,
+      "relevance_level_label": "低相关",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "Agent-Native CLI",
+      "business_scenario_keyword": "研发流程标准化",
+      "matched_directions": [
+        "ToB AI 研发重构",
+        "agent 训练框架"
+      ]
+    },
+    {
+      "full_name": "rmyndharis/OpenWA",
+      "period": "daily",
+      "rank": 7,
+      "relevance_score": 9,
+      "confidence_score": 6,
+      "relevance_level_label": "低相关",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "rmyndharis",
+      "business_scenario_keyword": "工具调用编排",
+      "matched_directions": []
+    },
+    {
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "period": "daily",
+      "rank": 8,
+      "relevance_score": 53,
+      "confidence_score": 6,
+      "relevance_level_label": "可观察",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "Coding Agent Runtime",
+      "business_scenario_keyword": "研发流程标准化",
+      "matched_directions": [
+        "agent 训练框架",
+        "ToB AI 研发重构",
+        "资源池"
+      ]
+    },
+    {
+      "full_name": "rohitg00/ai-engineering-from-scratch",
+      "period": "daily",
+      "rank": 9,
+      "relevance_score": 7,
+      "confidence_score": 6,
+      "relevance_level_label": "低相关",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "rohitg00",
+      "business_scenario_keyword": "研发流程标准化",
+      "matched_directions": []
+    },
+    {
+      "full_name": "teng-lin/notebooklm-py",
+      "period": "daily",
+      "rank": 10,
+      "relevance_score": 46,
+      "confidence_score": 6,
+      "relevance_level_label": "可观察",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "Coding Agent Runtime",
+      "business_scenario_keyword": "工具调用编排",
+      "matched_directions": [
+        "ToB AI 研发重构",
+        "agent 训练框架",
+        "需求整理到测试上线的全流程"
+      ]
+    },
+    {
+      "full_name": "tinyhumansai/openhuman",
+      "period": "weekly",
+      "rank": 1,
+      "relevance_score": 13,
+      "confidence_score": 6,
+      "relevance_level_label": "低相关",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "tinyhumansai",
+      "business_scenario_keyword": "私有化 AI 助手",
+      "matched_directions": []
+    },
+    {
+      "full_name": "colbymchenry/codegraph",
+      "period": "weekly",
+      "rank": 2,
+      "relevance_score": 52,
+      "confidence_score": 6,
+      "relevance_level_label": "可观察",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "Coding Agent Runtime",
+      "business_scenario_keyword": "企业知识库增强",
+      "matched_directions": [
+        "ToB AI 研发重构",
+        "agent 训练框架",
+        "知识库 / 知识图谱"
+      ]
+    },
+    {
+      "full_name": "Imbad0202/academic-research-skills",
+      "period": "weekly",
+      "rank": 3,
+      "relevance_score": 48,
+      "confidence_score": 6,
+      "relevance_level_label": "可观察",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "Skill Pack",
+      "business_scenario_keyword": "企业知识库增强",
+      "matched_directions": [
+        "agent 训练框架",
+        "ToB AI 研发重构",
+        "skills"
+      ]
+    },
+    {
+      "full_name": "supertone-inc/supertonic",
+      "period": "weekly",
+      "rank": 4,
+      "relevance_score": 32,
+      "confidence_score": 6,
+      "relevance_level_label": "低相关",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "Local-First AI App",
+      "business_scenario_keyword": "研发流程标准化",
+      "matched_directions": [
+        "资源池"
+      ]
+    },
+    {
+      "full_name": "rohitg00/agentmemory",
+      "period": "weekly",
+      "rank": 5,
+      "relevance_score": 61,
+      "confidence_score": 6,
+      "relevance_level_label": "可观察",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "Agent Memory",
+      "business_scenario_keyword": "Agent 持久记忆",
+      "matched_directions": [
+        "agent 训练框架",
+        "ToB AI 研发重构",
+        "需求整理到测试上线的全流程"
+      ]
+    },
+    {
+      "full_name": "CloakHQ/CloakBrowser",
+      "period": "weekly",
+      "rank": 6,
+      "relevance_score": 38,
+      "confidence_score": 6,
+      "relevance_level_label": "低相关",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "Browser Automation",
+      "business_scenario_keyword": "浏览器自动化风险评估",
+      "matched_directions": [
+        "ToB AI 研发重构",
+        "需求整理到测试上线的全流程"
+      ]
+    },
+    {
+      "full_name": "ruvnet/RuView",
+      "period": "weekly",
+      "rank": 7,
+      "relevance_score": 29,
+      "confidence_score": 6,
+      "relevance_level_label": "低相关",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "Content Automation Pipeline",
+      "business_scenario_keyword": "内容生产自动化",
+      "matched_directions": [
+        "ToB AI 研发重构"
+      ]
+    },
+    {
+      "full_name": "oven-sh/bun",
+      "period": "weekly",
+      "rank": 8,
+      "relevance_score": 46,
+      "confidence_score": 6,
+      "relevance_level_label": "可观察",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "Developer Runtime",
+      "business_scenario_keyword": "需求-测试-上线自动化",
+      "matched_directions": [
+        "ToB AI 研发重构",
+        "agent 训练框架",
+        "需求整理到测试上线的全流程"
+      ]
+    },
+    {
+      "full_name": "humanlayer/12-factor-agents",
+      "period": "weekly",
+      "rank": 9,
+      "relevance_score": 35,
+      "confidence_score": 6,
+      "relevance_level_label": "低相关",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "humanlayer",
+      "business_scenario_keyword": "需求-测试-上线自动化",
+      "matched_directions": [
+        "需求整理到测试上线的全流程",
+        "agent 训练框架"
+      ]
+    },
+    {
+      "full_name": "datawhalechina/easy-vibe",
+      "period": "weekly",
+      "rank": 10,
+      "relevance_score": 4,
+      "confidence_score": 6,
+      "relevance_level_label": "低相关",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "coding",
+      "business_scenario_keyword": "研发流程标准化",
+      "matched_directions": []
+    },
+    {
+      "full_name": "mattpocock/skills",
+      "period": "monthly",
+      "rank": 1,
+      "relevance_score": 42,
+      "confidence_score": 6,
+      "relevance_level_label": "低相关",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "Skill Pack",
+      "business_scenario_keyword": "技能市场治理",
+      "matched_directions": [
+        "skills"
+      ]
+    },
+    {
+      "full_name": "Alishahryar1/free-claude-code",
+      "period": "monthly",
+      "rank": 2,
+      "relevance_score": 41,
+      "confidence_score": 6,
+      "relevance_level_label": "低相关",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "Agent-Native CLI",
+      "business_scenario_keyword": "研发流程标准化",
+      "matched_directions": [
+        "ToB AI 研发重构",
+        "agent 训练框架"
+      ]
+    },
+    {
+      "full_name": "CloakHQ/CloakBrowser",
+      "period": "monthly",
+      "rank": 3,
+      "relevance_score": 40,
+      "confidence_score": 6,
+      "relevance_level_label": "低相关",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "Browser Automation",
+      "business_scenario_keyword": "浏览器自动化风险评估",
+      "matched_directions": [
+        "ToB AI 研发重构",
+        "需求整理到测试上线的全流程"
+      ]
+    },
+    {
+      "full_name": "rohitg00/agentmemory",
+      "period": "monthly",
+      "rank": 4,
+      "relevance_score": 61,
+      "confidence_score": 6,
+      "relevance_level_label": "可观察",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "Agent Memory",
+      "business_scenario_keyword": "Agent 持久记忆",
+      "matched_directions": [
+        "agent 训练框架",
+        "ToB AI 研发重构",
+        "需求整理到测试上线的全流程"
+      ]
+    },
+    {
+      "full_name": "anthropics/financial-services",
+      "period": "monthly",
+      "rank": 5,
+      "relevance_score": 29,
+      "confidence_score": 3,
+      "relevance_level_label": "低相关",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "anthropics",
+      "business_scenario_keyword": "研发流程标准化",
+      "matched_directions": [
+        "需求整理到测试上线的全流程"
+      ]
+    },
+    {
+      "full_name": "huggingface/ml-intern",
+      "period": "monthly",
+      "rank": 6,
+      "relevance_score": 7,
+      "confidence_score": 6,
+      "relevance_level_label": "低相关",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "ml-intern",
+      "business_scenario_keyword": "研发流程标准化",
+      "matched_directions": []
+    },
+    {
+      "full_name": "colbymchenry/codegraph",
+      "period": "monthly",
+      "rank": 7,
+      "relevance_score": 46,
+      "confidence_score": 6,
+      "relevance_level_label": "可观察",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "Coding Agent Runtime",
+      "business_scenario_keyword": "企业知识库增强",
+      "matched_directions": [
+        "ToB AI 研发重构",
+        "agent 训练框架",
+        "知识库 / 知识图谱"
+      ]
+    },
+    {
+      "full_name": "multica-ai/andrej-karpathy-skills",
+      "period": "monthly",
+      "rank": 8,
+      "relevance_score": 42,
+      "confidence_score": 6,
+      "relevance_level_label": "低相关",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "Skill Pack",
+      "business_scenario_keyword": "研发流程标准化",
+      "matched_directions": [
+        "agent 训练框架",
+        "ToB AI 研发重构",
+        "skills"
+      ]
+    },
+    {
+      "full_name": "AIDC-AI/Pixelle-Video",
+      "period": "monthly",
+      "rank": 9,
+      "relevance_score": 26,
+      "confidence_score": 6,
+      "relevance_level_label": "低相关",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "Content Automation Pipeline",
+      "business_scenario_keyword": "内容生产自动化",
+      "matched_directions": [
+        "ToB AI 研发重构"
+      ]
+    },
+    {
+      "full_name": "soxoj/maigret",
+      "period": "monthly",
+      "rank": 10,
+      "relevance_score": 3,
+      "confidence_score": 6,
+      "relevance_level_label": "低相关",
+      "confidence_level_label": "证据不足",
+      "technical_keyword": "soxoj",
+      "business_scenario_keyword": "研发流程标准化",
+      "matched_directions": []
+    }
+  ],
+  "keyword_heat_ranking": [
+    {
+      "keyword": "研发流程标准化",
+      "heat": 86,
+      "width": 100
+    },
+    {
+      "keyword": "Skill Pack",
+      "heat": 64,
+      "width": 74
+    },
+    {
+      "keyword": "Coding Agent Runtime",
+      "heat": 46,
+      "width": 53
+    },
+    {
+      "keyword": "企业知识库增强",
+      "heat": 43,
+      "width": 50
+    },
+    {
+      "keyword": "技能市场治理",
+      "heat": 38,
+      "width": 44
+    },
+    {
+      "keyword": "Agent-Native CLI",
+      "heat": 21,
+      "width": 24
+    },
+    {
+      "keyword": "Agent Memory",
+      "heat": 18,
+      "width": 21
+    },
+    {
+      "keyword": "Agent 持久记忆",
+      "heat": 18,
+      "width": 21
+    },
+    {
+      "keyword": "Browser Automation",
+      "heat": 18,
+      "width": 21
+    },
+    {
+      "keyword": "浏览器自动化风险评估",
+      "heat": 18,
+      "width": 21
+    },
+    {
+      "keyword": "Plugin Directory",
+      "heat": 15,
+      "width": 17
+    },
+    {
+      "keyword": "工具调用编排",
+      "heat": 15,
+      "width": 17
+    }
+  ]
+}

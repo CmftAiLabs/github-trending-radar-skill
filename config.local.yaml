@@ -1,0 +1,61 @@
+# Commit-safe local defaults.
+# Secrets are read only from environment variables; do not put API keys in this file.
+
+github:
+  token_env: GITHUB_TOKEN
+  timeout_seconds: 6
+  user_agent: github-trending-radar-skill/0.1
+
+report:
+  top_n: 10
+  output_dir: reports/latest
+  language: zh-CN
+
+history:
+  enabled: true
+  retention_days: 60
+  save_full_snapshot: false
+
+llm_polish:
+  enabled: true
+  provider: openai_compatible
+  apply_to:
+    hero_summary: true
+    matrix_fields: true
+    trend_analysis: true
+  matrix_fields:
+    - technical_core_summary
+    - lab_takeaway
+  trend_min_history_days: 6
+  base_url_env: NEWAPI_BASE_URL
+  api_key_env: NEWAPI_API_KEY
+  model_env: RADAR_LLM_MODEL
+  model: aly-qwen3.7-max
+  timeout_seconds: 120
+  max_input_chars: 500
+  max_output_tokens: 240
+  max_calls_per_run: 15
+  max_consecutive_failures: 2
+  cache_enabled: true
+  cache_path: data/cache/llm_polish_cache.json
+  preserve_terms:
+    - code graph
+    - CLI
+    - MCP
+    - agent memory
+    - plugin
+    - Docker
+    - API
+    - sandbox
+    - knowledge graph
+    - vector search
+    - RAG
+
+ai_lab_focus:
+  - ToB AI 研发重构
+  - 需求整理到测试上线的全流程
+  - agent 训练框架
+  - skills
+  - 知识库 / 知识图谱
+  - 数据安全
+  - 资源池

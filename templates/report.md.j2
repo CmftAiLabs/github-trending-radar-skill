@@ -1,0 +1,68 @@
+# AI Lab Daily Radar
+
+生成时间：{{ generated_at }}
+
+{{ hero_summary }}
+
+## KPI
+
+{% for kpi in kpis %}
+- {{ kpi.label }}：{{ kpi.value }}（{{ kpi.hint }}）
+{% endfor %}
+
+## AI Lab 重点雷达矩阵
+
+| 榜单 | Repository | 相关性 | 可信度 | 命中方向 | 技术核心摘要（开发视角） | AI Lab 参考意义（产品视角） |
+| --- | --- | --- | --- | --- | --- | --- |
+{% for repo in matrix_repos -%}
+| {{ repo.canonical_period_label }} | [{{ repo.full_name }}]({{ repo.html_url }}) | {{ repo.relevance_level_label }} | {{ repo.confidence_level_label }} | {{ repo.matched_directions|join("、") if repo.matched_directions else "观察" }} | {{ repo.technical_core_summary }} | {{ repo.lab_takeaway }} |
+{% endfor %}
+
+## 三榜单总览
+
+格式：可点击链接 /（技术关键词 & 业务场景关键词）/ 相关性等级 / 可信度等级
+
+{% for period, repos in groups.items() %}
+### {{ period_labels[period] }}
+
+{% for repo in repos[:10] %}
+{{ loop.index }}. [{{ repo.full_name }}]({{ repo.html_url }}) /（{{ repo.technical_keyword }} & {{ repo.business_scenario_keyword }}）/ {{ repo.relevance_level_label }} / {{ repo.confidence_level_label }}
+{% endfor %}
+
+{% endfor %}
+
+## 关键词热度排行
+
+{% for row in keyword_heat_ranking %}
+- {{ row.keyword }}：{{ row.heat }}
+{% endfor %}
+
+## AI Lab 方向热力图
+
+{% for row in direction_heatmap %}
+- {{ row.direction }}：{% for cell in row.cells %}{{ cell.period }} {{ cell.count }}{% if not loop.last %} / {% endif %}{% endfor %}
+{% else %}
+- 暂无方向热力。
+{% endfor %}
+
+## 跨榜单稳定性分析
+
+daily+weekly = 短期升温；weekly+monthly = 持续趋势；daily+weekly+monthly = 稳定趋势；monthly only = 长尾热度。
+
+{% for row in overlap_analysis %}
+- {{ row.full_name }}：{{ row.stability }}（{{ row.periods|join(" + ") }}）
+{% else %}
+- 当前跨榜单重叠较少，热点仍处于分散状态。
+{% endfor %}
+
+## 历史趋势
+
+{{ trend_analysis.title }}：{{ trend_analysis.summary }}
+
+{% if matrix_risky_repos %}
+## 风险提醒
+
+{% for repo in matrix_risky_repos %}
+- [{{ repo.full_name }}]({{ repo.html_url }})：{{ repo.risk_severity or "低" }}，{{ repo.risk_notice }}
+{% endfor %}
+{% endif %}
