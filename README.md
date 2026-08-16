@@ -1,6 +1,6 @@
 # github-trending-radar-skill
 
-本项目用于抓取 GitHub Trending daily / weekly / monthly 榜单，补充 GitHub API 信号，并生成面向 AI Lab 决策的中文技术雷达报告。
+本项目用于抓取 GitHub Trending daily / weekly / monthly 榜单，并生成面向 AI Lab 决策的中文技术雷达报告。
 
 ## 输出
 
